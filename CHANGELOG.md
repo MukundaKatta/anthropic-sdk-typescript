@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.90.1 (2026-04-18)
+
+Full Changelog: [sdk-v0.90.0...sdk-v0.90.1](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.90.0...sdk-v0.90.1)
+
+### Chores
+
+* **tests:** bump steady to v0.22.1 ([219a971](https://github.com/anthropics/anthropic-sdk-typescript/commit/219a9717439a458189ac83633b2d5cd9f1ad7d25))
+
 ## 0.90.0 (2026-04-16)
 
 Full Changelog: [sdk-v0.89.0...sdk-v0.90.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.89.0...sdk-v0.90.0)
